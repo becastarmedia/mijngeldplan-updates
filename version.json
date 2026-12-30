@@ -1,16 +1,16 @@
 {
     "android": {
-        "notes": "Nieuw: sweep — wat je aan het einde van een periode overhoudt zet je met een knop op sparen, daarna start de nieuwe periode schoon met je salaris. Plus de Schiphol-rit van 10 januari 2027 als geplande uitgave.",
-        "sha256": "3ea289eab96dc38354d2657c09eac470d9c00e3ab3bc45bb8472051d6570dbef",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.26/MijnGeldplan-1.0.26.apk",
-        "version": "1.0.26",
-        "versionCode": 27
+        "notes": "Wallet-fix: sparen gaat echt van je rekening af naar je wallet/spaarpotjes, zodat veilig te besteden klopt met je echte rekening.",
+        "sha256": "b56c253fd07e392f065a6be983afca05f0b071fd6f5bdd752cc57acc2360d311",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.27/MijnGeldplan-1.0.27.apk",
+        "version": "1.0.27",
+        "versionCode": 28
     },
     "updatedAt": "2026-12-30",
     "windows": {
-        "notes": "Nieuw: sweep — wat je aan het einde van een periode overhoudt zet je met een knop op sparen, daarna start de nieuwe periode schoon met je salaris. Plus de Schiphol-rit van 10 januari 2027 als geplande uitgave.",
-        "sha256": "ab0b9bcd44c4997020f9cfddfec1b129b9575c03fcf1e0d700fc485e9b8ac2d7",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.26/MijnGeldplan-Windows-1.0.25.zip",
-        "version": "1.0.25"
+        "notes": "Wallet-fix: sparen gaat echt van je rekening af naar je wallet/spaarpotjes, zodat veilig te besteden klopt met je echte rekening.",
+        "sha256": "d91d874c1441b553381a825db75e2b0179c5cf70c120b88216a8c64dab949145",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.27/MijnGeldplan-Windows-1.0.26.zip",
+        "version": "1.0.26"
     }
 }

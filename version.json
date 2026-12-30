@@ -1,16 +1,16 @@
 {
     "android": {
-        "notes": "Nieuw: \"Al gespaard\" per spaarpotje in het groeipad. Je ziet visueel per potje (emergency fund, peace of mind, onderhoud huis, fun/invest) wat je al gespaard hebt, opgeteld uit je echte boekingen. Je spaarbuffer wordt daaruit afgeleid en groeit mee met wat je wegzet.",
-        "sha256": "3c9bdffe4e8f94f648cebb5115b4b8f412ee4f9b46976ad64178d4838cd4d9d2",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.21/MijnGeldplan-1.0.21.apk",
-        "version": "1.0.21",
-        "versionCode": 22
+        "notes": "Fix: spaarpotjes-verdeling. Je gespaarde geld zit nu eerst in Peace of mind en je kunt de verdeling per potje zelf aanpassen in het groeipad.",
+        "sha256": "e6444fd77237cd5344d1e6e8b38c362fc3502b42796732336ccf6874c27ade6b",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.22/MijnGeldplan-1.0.22.apk",
+        "version": "1.0.22",
+        "versionCode": 23
     },
     "updatedAt": "2026-12-30",
     "windows": {
-        "notes": "Nieuw: \"Al gespaard\" per spaarpotje in het groeipad. Je ziet visueel per potje (emergency fund, peace of mind, onderhoud huis, fun/invest) wat je al gespaard hebt, opgeteld uit je echte boekingen. Je spaarbuffer wordt daaruit afgeleid en groeit mee met wat je wegzet.",
-        "sha256": "da5cce956e6123a347f66c9ba1b3359b000a14840f17f670cb60a4f71cd8f217",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.21/MijnGeldplan-Windows-1.0.20.zip",
-        "version": "1.0.20"
+        "notes": "Fix: spaarpotjes-verdeling. Je gespaarde geld zit nu eerst in Peace of mind en je kunt de verdeling per potje zelf aanpassen in het groeipad.",
+        "sha256": "2a2acace7c4560d4fa45990ebad5b31381f109ab3ab02133212f7395b6fddd6f",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.22/MijnGeldplan-Windows-1.0.21.zip",
+        "version": "1.0.21"
     }
 }

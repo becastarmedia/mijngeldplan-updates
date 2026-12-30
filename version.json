@@ -1,16 +1,16 @@
 {
     "android": {
-        "notes": "Fix: spaarpotjes-verdeling. Je gespaarde geld zit nu eerst in Peace of mind en je kunt de verdeling per potje zelf aanpassen in het groeipad.",
-        "sha256": "e6444fd77237cd5344d1e6e8b38c362fc3502b42796732336ccf6874c27ade6b",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.22/MijnGeldplan-1.0.22.apk",
-        "version": "1.0.22",
-        "versionCode": 23
+        "notes": "Nieuw: dynamische mijlpalen die meebewegen met je echte boekingen, en een visueel uitgavenoverzicht per periode zodat je snel ziet wat je per salarisperiode uitgaf, per categorie met balken.",
+        "sha256": "e9437ab4b2ebce4fb2225b6dc55cf3b65caf68999e9f728036ee16df6c12ca16",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.23/MijnGeldplan-1.0.23.apk",
+        "version": "1.0.23",
+        "versionCode": 24
     },
     "updatedAt": "2026-12-30",
     "windows": {
-        "notes": "Fix: spaarpotjes-verdeling. Je gespaarde geld zit nu eerst in Peace of mind en je kunt de verdeling per potje zelf aanpassen in het groeipad.",
-        "sha256": "2a2acace7c4560d4fa45990ebad5b31381f109ab3ab02133212f7395b6fddd6f",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.22/MijnGeldplan-Windows-1.0.21.zip",
-        "version": "1.0.21"
+        "notes": "Nieuw: dynamische mijlpalen die meebewegen met je echte boekingen, en een visueel uitgavenoverzicht per periode zodat je snel ziet wat je per salarisperiode uitgaf, per categorie met balken.",
+        "sha256": "0b4a3fee9e8e861d7952b39e2bdf18b966a8165e69a234a01941ffc0d6758bc8",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.23/MijnGeldplan-Windows-1.0.22.zip",
+        "version": "1.0.22"
     }
 }

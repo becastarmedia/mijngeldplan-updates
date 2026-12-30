@@ -1,16 +1,16 @@
 {
     "android": {
-        "notes": "Alle inzichten in een keer: een-oogopslag-home, agenda met lopend saldo, periode vergelijken, potjes als wallet-kaarten, snelle invoer, wat-als-schuifjes, jaaroverzicht en meldingen alleen als een vaste last afwijkt.",
-        "sha256": "0a3f4ef63184e0f53069f50ef530dfe4ca6d98d8688c27479db7e41a04ab8b6b",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.28/MijnGeldplan-1.0.28.apk",
-        "version": "1.0.28",
-        "versionCode": 29
+        "notes": "Wallet-label klopt nu: je wallet is je betaalrekening en je spaarpotjes staan daar apart van.",
+        "sha256": "0a085cec2d2874b70690e035a09a4778aee4ac51e56e559585e704fe5581c5e5",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.29/MijnGeldplan-1.0.29.apk",
+        "version": "1.0.29",
+        "versionCode": 30
     },
     "updatedAt": "2026-12-30",
     "windows": {
-        "notes": "Alle inzichten in een keer: een-oogopslag-home, agenda met lopend saldo, periode vergelijken, potjes als wallet-kaarten, snelle invoer, wat-als-schuifjes, jaaroverzicht en meldingen alleen als een vaste last afwijkt.",
-        "sha256": "adc11dc89630253b80ac5808781b4f087f53c9cb6627568d73aa27448b86c791",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.28/MijnGeldplan-Windows-1.0.27.zip",
-        "version": "1.0.27"
+        "notes": "Wallet-label klopt nu: je wallet is je betaalrekening en je spaarpotjes staan daar apart van.",
+        "sha256": "58a8fde22678a3e735256c16f3fccc50173cc6c033ed75e023d627ce7085a482",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.29/MijnGeldplan-Windows-1.0.28.zip",
+        "version": "1.0.28"
     }
 }

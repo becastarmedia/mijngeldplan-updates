@@ -1,16 +1,16 @@
 {
-  "android": {
-    "version": "1.0.20",
-    "versionCode": 21,
-    "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.20/MijnGeldplan-1.0.20.apk",
-    "notes": "Automatisch updaten in de app: nieuwe versies verschijnen voortaan als melding in Mijn Geldplan en installeren met één tik. Verder: naar sparen boeken is geen uitgave meer, eigen categorieën zoals Huis spullen, uitgaven bewerken zonder naar boven te scrollen, en bij afgevinkte potjes zie je nu de afvinkdatum plus een boeking in de tijdlijn.",
-    "sha256": "f41b2d38536b57335bd6b876aabb6bfdad411f83223135631faf378afcaeef6e"
-  },
-  "windows": {
-    "version": "1.0.19",
-    "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.20/MijnGeldplan-Windows-1.0.19.zip",
-    "notes": "Automatisch updaten in de app: nieuwe versies verschijnen voortaan als melding in Mijn Geldplan en installeren met één tik. Verder: naar sparen boeken is geen uitgave meer, eigen categorieën zoals Huis spullen, uitgaven bewerken zonder naar boven te scrollen, en bij afgevinkte potjes zie je nu de afvinkdatum plus een boeking in de tijdlijn.",
-    "sha256": "e05592460fcdde769eaeb0f2c0e3d4b3a7c2a5f0d99f56284a4c24c5128f1f05"
-  },
-  "updatedAt": "2026-12-30"
+    "android": {
+        "notes": "Nieuw: \"Al gespaard\" per spaarpotje in het groeipad. Je ziet visueel per potje (emergency fund, peace of mind, onderhoud huis, fun/invest) wat je al gespaard hebt, opgeteld uit je echte boekingen. Je spaarbuffer wordt daaruit afgeleid en groeit mee met wat je wegzet.",
+        "sha256": "3c9bdffe4e8f94f648cebb5115b4b8f412ee4f9b46976ad64178d4838cd4d9d2",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.21/MijnGeldplan-1.0.21.apk",
+        "version": "1.0.21",
+        "versionCode": 22
+    },
+    "updatedAt": "2026-12-30",
+    "windows": {
+        "notes": "Nieuw: \"Al gespaard\" per spaarpotje in het groeipad. Je ziet visueel per potje (emergency fund, peace of mind, onderhoud huis, fun/invest) wat je al gespaard hebt, opgeteld uit je echte boekingen. Je spaarbuffer wordt daaruit afgeleid en groeit mee met wat je wegzet.",
+        "sha256": "da5cce956e6123a347f66c9ba1b3359b000a14840f17f670cb60a4f71cd8f217",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.21/MijnGeldplan-Windows-1.0.20.zip",
+        "version": "1.0.20"
+    }
 }

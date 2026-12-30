@@ -1,16 +1,16 @@
 {
     "android": {
-        "notes": "Nieuw: schermen direct visueel duidelijk zonder lap tekst. Tijdlijn toont geplande posten als agenda per datum, Vaste lasten en Potjes zijn compact met balken en grote bedragen.",
-        "sha256": "182518467f6672ff9377c927e1ce065006e28868d22000dde542a0ad471031fc",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.24/MijnGeldplan-1.0.24.apk",
-        "version": "1.0.24",
-        "versionCode": 25
+        "notes": "Fix: de audit telt extra inkomsten die naar sparen zijn geboekt nu mee als bestemming, in plaats van alles als vrij besteden te zien.",
+        "sha256": "dab5896d96f5e870023173c8470578a8a92ac53543b97843cd6f8c809dce3d8a",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.25/MijnGeldplan-1.0.25.apk",
+        "version": "1.0.25",
+        "versionCode": 26
     },
     "updatedAt": "2026-12-30",
     "windows": {
-        "notes": "Nieuw: schermen direct visueel duidelijk zonder lap tekst. Tijdlijn toont geplande posten als agenda per datum, Vaste lasten en Potjes zijn compact met balken en grote bedragen.",
-        "sha256": "278a436ca4b1bf57a2a5e112a08446bd8a785d21ea7a886ad0ef4c8e2295537f",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.24/MijnGeldplan-Windows-1.0.23.zip",
-        "version": "1.0.23"
+        "notes": "Fix: de audit telt extra inkomsten die naar sparen zijn geboekt nu mee als bestemming, in plaats van alles als vrij besteden te zien.",
+        "sha256": "135cc09ca71915acbf17cd37fb077cef701a7971188fe16ae4d40e608385bcea",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.25/MijnGeldplan-Windows-1.0.24.zip",
+        "version": "1.0.24"
     }
 }

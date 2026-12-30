@@ -1,16 +1,16 @@
 {
     "android": {
-        "notes": "Nieuw: dynamische mijlpalen die meebewegen met je echte boekingen, en een visueel uitgavenoverzicht per periode zodat je snel ziet wat je per salarisperiode uitgaf, per categorie met balken.",
-        "sha256": "e9437ab4b2ebce4fb2225b6dc55cf3b65caf68999e9f728036ee16df6c12ca16",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.23/MijnGeldplan-1.0.23.apk",
-        "version": "1.0.23",
-        "versionCode": 24
+        "notes": "Nieuw: schermen direct visueel duidelijk zonder lap tekst. Tijdlijn toont geplande posten als agenda per datum, Vaste lasten en Potjes zijn compact met balken en grote bedragen.",
+        "sha256": "182518467f6672ff9377c927e1ce065006e28868d22000dde542a0ad471031fc",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.24/MijnGeldplan-1.0.24.apk",
+        "version": "1.0.24",
+        "versionCode": 25
     },
     "updatedAt": "2026-12-30",
     "windows": {
-        "notes": "Nieuw: dynamische mijlpalen die meebewegen met je echte boekingen, en een visueel uitgavenoverzicht per periode zodat je snel ziet wat je per salarisperiode uitgaf, per categorie met balken.",
-        "sha256": "0b4a3fee9e8e861d7952b39e2bdf18b966a8165e69a234a01941ffc0d6758bc8",
-        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.23/MijnGeldplan-Windows-1.0.22.zip",
-        "version": "1.0.22"
+        "notes": "Nieuw: schermen direct visueel duidelijk zonder lap tekst. Tijdlijn toont geplande posten als agenda per datum, Vaste lasten en Potjes zijn compact met balken en grote bedragen.",
+        "sha256": "278a436ca4b1bf57a2a5e112a08446bd8a785d21ea7a886ad0ef4c8e2295537f",
+        "url": "https://github.com/becastarmedia/mijngeldplan-updates/releases/download/v1.0.24/MijnGeldplan-Windows-1.0.23.zip",
+        "version": "1.0.23"
     }
 }
